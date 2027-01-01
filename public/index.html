@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111116">
+<title>Genre Clash — Secret Draw</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="shell">
+  <header class="top"><div class="mark">GC<span>✳</span></div><div class="top-note">MUSIC PARTY • SECRET DRAW</div></header>
+  <section class="intro">
+    <p class="eyebrow">YOUR SOUND. YOUR CHALLENGE.</p>
+    <h1>GENRE<br><i>CLASH</i></h1>
+    <p class="sub">Один учасник — один жанр. Витягнутий жанр одразу зникає з розіграшу.</p>
+  </section>
+  <section class="draw-panel" id="panel">
+    <div class="panel-head"><span class="live-dot"></span><span>SECRET RANDOMIZER</span><span class="counter" id="counter">Завантаження…</span></div>
+    <label for="name">Введи своє ім’я</label>
+    <div class="entry"><input id="name" maxlength="40" placeholder="Наприклад, Аня" autocomplete="name"><button id="draw">ВИТЯГНУТИ ↗</button></div>
+    <p class="hint" id="hint">Твій результат побачиш тільки ти. Використовуй своє ім’я лише один раз.</p>
+    <div class="result" id="result" aria-live="polite">
+      <div class="result-icon" id="emoji">✳</div>
+      <div class="result-label" id="resultLabel">ТВІЙ ЖАНР</div>
+      <div class="result-title" id="genre">READY?</div>
+      <p id="resultNote">Натисни кнопку, щоб дізнатися свій музичний виклик.</p>
+    </div>
+  </section>
+  <footer><span>15 GENRES · NO REPEATS</span><span>LET THE MUSIC COLLIDE ✦</span></footer>
+</main>
+<script src="/app.js"></script>
+</body></html>
